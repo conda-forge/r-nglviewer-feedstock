@@ -3,7 +3,7 @@
 
 package:
   name: r-nglviewer
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 69d675108f7c04f2ff6bdaa7c6f3649abfeba33d0c099d419f02777e1bcc5aee
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
